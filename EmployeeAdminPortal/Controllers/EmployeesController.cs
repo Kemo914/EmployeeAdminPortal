@@ -51,6 +51,7 @@ namespace EmployeeAdminPortal.Controllers
             employee.Phone = updateEmployeeDto.Phone;
             employee.Salary = updateEmployeeDto.Salary;
 
+            dbContext.SaveChanges();
             return Ok(employee);
         }
 
